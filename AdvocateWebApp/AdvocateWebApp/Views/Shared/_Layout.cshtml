@@ -85,7 +85,7 @@
                             </a>
                             <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 py-2" aria-labelledby="userDropdown">
                                 <li><span class="dropdown-item-text text-muted small fw-semibold border-bottom pb-1 mb-1">Signed in as<br /><strong class="text-dark">@userFullName</strong></span></li>
-                               
+                                <li><a class="dropdown-item py-1" href="@Url.Action("Index", "Dashboard", new { area = "Client" })"><i class="bi bi-speedometer2 me-2"></i> Client Dashboard</a></li>
                                 <li><hr class="dropdown-divider"></li>
                                 <li>
                                     <form class="form-inline px-2" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
@@ -397,6 +397,13 @@
     <main role="main" class="w-100 flex-grow-1">
         @RenderBody()
     </main>
+
+    <!-- FLOATING CHATBOT REDIRECT BUTTON -->
+    <div class="position-fixed bottom-0 end-0 m-4 z-3">
+        <a href="@Url.Action("Index", "Chat", new { area = "Admin" })" class="btn btn-dark rounded-circle shadow-lg d-flex align-items-center justify-content-center text-white border-2 border-white text-decoration-none" style="width: 60px; height: 60px; background-color: var(--accent-color, #1a2530); transition: transform 0.2s;" title="Open Legal Assistant Portal">
+            <i class="bi bi-chat-dots-fill fs-4"></i>
+        </a>
+    </div>
 
     <!-- FOOTER SECTION -->
     <footer class="footer mt-auto py-5 bg-dark text-white">

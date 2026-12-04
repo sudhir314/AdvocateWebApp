@@ -1,0 +1,124 @@
+﻿@{
+    ViewData["Title"] = "High Court Legal AI Assistant - Advocate Portal";
+}
+
+<div class="container py-4 my-auto">
+    <div class="row justify-content-center">
+        <div class="col-md-11 col-lg-9 col-xl-8">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden d-flex flex-column" style="height: 75vh; min-height: 550px;">
+
+                <div class="card-header text-white d-flex align-items-center py-3 px-4 flex-shrink-0" style="background-color: var(--accent-color, #1a2530) !important;">
+                    <div class="bg-white bg-opacity-15 p-2 rounded-circle me-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 45px; height: 45px;">
+                        <i class="bi bi-robot fs-4 text-white"></i>
+                    </div>
+                    <div>
+                        <h4 class="fw-bold font-playfair mb-0 text-white" style="font-family: 'Playfair Display', serif;">High Court Legal Assistant</h4>
+                        <span class="text-white-50" style="font-size: 0.75rem;"><i class="bi bi-circle-fill text-success" style="font-size: 0.5rem;"></i> Online | Secure Portal Guidance & Q&A</span>
+                    </div>
+                </div>
+
+                <div class="card-body p-4 overflow-auto bg-light flex-grow-1" id="chatMessages">
+                    <div class="d-flex align-items-start mb-3">
+                        <div class="flex-shrink-0 text-white rounded-circle d-flex align-items-center justify-content-center me-2 shadow-sm" style="width: 35px; height: 35px; background-color: var(--accent-color, #1a2530);">
+                            <i class="bi bi-robot" style="font-size: 0.9rem;"></i>
+                        </div>
+                        <div class="p-3 rounded-4 shadow-sm bg-white text-dark border" style="max-width: 80%; font-size: 0.92rem; line-height: 1.5;">
+                            Hello! Welcome to the Advocate Portal Legal Assistant. How can I assist you with your legal matter, bail application, or writ petition today?
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer bg-white border-top p-3 p-md-3 flex-shrink-0">
+                    <div class="input-group input-group-lg">
+                        <input type="text" id="chatInput" class="form-control rounded-start-pill px-4 py-2 border-end-0 shadow-none fs-6" placeholder="Type your legal query (e.g., Bail, Writ Petition, Divorce)..." autocomplete="off">
+                        <button class="btn btn-dark rounded-end-pill px-4 shadow-none d-flex align-items-center justify-content-center" id="chatSendBtn" style="background-color: var(--accent-color, #1a2530); border-color: var(--accent-color, #1a2530);">
+                            <i class="bi bi-send-fill text-white fs-5"></i>
+                        </button>
+                    </div>
+                    <div class="text-center mt-2">
+                        <span class="text-muted" style="font-size: 0.7rem;"><i class="bi bi-shield-lock-fill text-success me-1"></i> Secure High Court Encrypted Communication Channel</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            function sendUserMessage() {
+                let userText = $('#chatInput').val().trim();
+                if (!userText) return;
+
+                // Append User Message Bubble
+                $('#chatMessages').append(`
+                            <div class="d-flex justify-content-end mb-3">
+                                <div class="p-3 rounded-4 shadow-sm text-white" style="max-width: 80%; font-size: 0.92rem; line-height: 1.5; background-color: var(--accent-color, #1a2530);">
+                                    ${$('<div>').text(userText).html()}
+                                </div>
+                            </div>
+                        `);
+
+                $('#chatInput').val('');
+                let chatContainer = $('#chatMessages');
+                chatContainer.scrollTop(chatContainer[0].scrollHeight);
+
+                // Add Temporary Loading Indicator
+                let loadingId = 'loading-' + Date.now();
+                $('#chatMessages').append(`
+                            <div id="${loadingId}" class="d-flex align-items-start mb-3">
+                                <div class="flex-shrink-0 text-white rounded-circle d-flex align-items-center justify-content-center me-2 shadow-sm" style="width: 35px; height: 35px; background-color: var(--accent-color, #1a2530);">
+                                    <i class="bi bi-robot" style="font-size: 0.9rem;"></i>
+                                </div>
+                                <div class="p-3 rounded-4 shadow-sm bg-white text-muted border fst-italic" style="font-size: 0.92rem;">
+                                    <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Assistant is thinking...
+                                </div>
+                            </div>
+                        `);
+                chatContainer.scrollTop(chatContainer[0].scrollHeight);
+
+                // Send request to Backend Controller
+                $.post('@Url.Action("GetBotResponse", "Chat", new { area = "Admin" })', { message: userText }, function(response) {
+                    $('#' + loadingId).remove(); // Remove loading bubble
+                    $('#chatMessages').append(`
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="flex-shrink-0 text-white rounded-circle d-flex align-items-center justify-content-center me-2 shadow-sm" style="width: 35px; height: 35px; background-color: var(--accent-color, #1a2530);">
+                                        <i class="bi bi-robot" style="font-size: 0.9rem;"></i>
+                                    </div>
+                                    <div class="p-3 rounded-4 shadow-sm bg-white text-dark border" style="max-width: 80%; font-size: 0.92rem; line-height: 1.5;">
+                                        ${response.reply}
+                                    </div>
+                                </div>
+                            `);
+                    chatContainer.scrollTop(chatContainer[0].scrollHeight);
+                }).fail(function() {
+                    $('#' + loadingId).remove();
+                    $('#chatMessages').append(`
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="flex-shrink-0 bg-danger text-white rounded-circle d-flex align-items-center justify-content-center me-2 shadow-sm" style="width: 35px; height: 35px;">
+                                        <i class="bi bi-exclamation-triangle" style="font-size: 0.9rem;"></i>
+                                    </div>
+                                    <div class="p-3 rounded-4 shadow-sm bg-light text-danger border" style="max-width: 80%; font-size: 0.92rem; line-height: 1.5;">
+                                        Connection timeout or server error. Please try again.
+                                    </div>
+                                </div>
+                            `);
+                    chatContainer.scrollTop(chatContainer[0].scrollHeight);
+                });
+            }
+
+            $('#chatSendBtn').click(function() {
+                sendUserMessage();
+            });
+
+            $('#chatInput').keypress(function(e) {
+                if (e.which === 13) {
+                    e.preventDefault();
+                    sendUserMessage();
+                }
+            });
+        });
+    </script>
+}

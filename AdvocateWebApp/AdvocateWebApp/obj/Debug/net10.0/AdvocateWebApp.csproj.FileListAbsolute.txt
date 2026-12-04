@@ -1230,3 +1230,1235 @@ D:\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp
 D:\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.genruntimeconfig.cache
 D:\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\ref\AdvocateWebApp.dll
 D:\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\6e2eo5ugt9-{0}-3rq7yg9a68-3rq7yg9a68.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\appsettings.Development.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\appsettings.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\libman.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.staticwebassets.endpoints.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.staticwebassets.runtime.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.exe
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.deps.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.runtimeconfig.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.pdb
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Session.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.CSharp.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Memory.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Features.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Http.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Validation.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.JSInterop.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Net.Http.Headers.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.VisualBasic.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.VisualBasic.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Win32.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Win32.Registry.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\mscorlib.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\netstandard.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.AppContext.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Buffers.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.Concurrent.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.Immutable.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.NonGeneric.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.Specialized.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.Annotations.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.TypeConverter.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Configuration.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Console.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Data.Common.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Data.DataSetExtensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Data.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Contracts.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Debug.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.DiagnosticSource.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.EventLog.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Process.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.StackTrace.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Tools.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.TraceSource.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Tracing.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Drawing.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Drawing.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Dynamic.Runtime.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Formats.Asn1.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Formats.Cbor.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Formats.Tar.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Globalization.Calendars.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Globalization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Globalization.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.Brotli.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.FileSystem.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.ZipFile.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.Watcher.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.IsolatedStorage.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.MemoryMappedFiles.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Pipelines.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Pipes.AccessControl.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Pipes.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.AsyncEnumerable.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.Expressions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.Parallel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.Queryable.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Memory.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Http.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Http.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.HttpListener.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Mail.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.NameResolution.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.NetworkInformation.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Ping.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Quic.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Requests.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Security.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.ServerSentEvents.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.ServicePoint.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Sockets.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebClient.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebHeaderCollection.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebProxy.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebSockets.Client.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebSockets.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Numerics.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Numerics.Vectors.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ObjectModel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.DispatchProxy.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Emit.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Metadata.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.TypeExtensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Resources.Reader.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Resources.ResourceManager.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Resources.Writer.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Handles.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.InteropServices.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Intrinsics.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Loader.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Numerics.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Xml.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.AccessControl.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Claims.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Cng.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Csp.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Encoding.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Primitives.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Xml.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Principal.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Principal.Windows.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.SecureString.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ServiceModel.Web.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ServiceProcess.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encoding.CodePages.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encoding.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encoding.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encodings.Web.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.RegularExpressions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.AccessControl.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Channels.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Overlapped.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.RateLimiting.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.Parallel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Thread.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.ThreadPool.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Timer.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Transactions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Transactions.Local.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ValueTuple.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Web.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Web.HttpUtility.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Windows.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.Linq.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.ReaderWriter.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.Serialization.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XDocument.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XmlDocument.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XmlSerializer.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XPath.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XPath.XDocument.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\WindowsBase.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Azure.Core.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Azure.Identity.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Humanizer.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.ClientModel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.CodeDom.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Memory.Data.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\DataAccess.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Models.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Utility.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\DataAccess.pdb
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Models.pdb
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Utility.pdb
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.csproj.AssemblyReference.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.AssemblyInfoInputs.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.AssemblyInfo.cs
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.csproj.CoreCompileInputs.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.MvcApplicationPartsAssemblyInfo.cs
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.RazorAssemblyInfo.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.RazorAssemblyInfo.cs
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.sourcelink.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\scopedcss\bundle\AdvocateWebApp.styles.css
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\scopedcss\projectbundle\AdvocateWebApp.bundle.scp.css
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yaqu68f3dq-{0}-uq7z9i6f3v-uq7z9i6f3v.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vq1s7k3v8g-{0}-muaqsp0a57-muaqsp0a57.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\6e2eo5ugt9-{0}-3rq7yg9a68-3rq7yg9a68.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\twjdbp5jxb-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\p3al6yjbyu-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\a5umg7d6a2-{0}-zqltuijmmh-zqltuijmmh.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\r1hx92fm6i-{0}-026e6kk7rh-026e6kk7rh.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\naurinmf3w-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\x8ia8triur-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\5y7i472acq-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\kkyaj7571g-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\gz7tj1wkm2-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yjx3rvwxaq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ibau9tkmlb-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\70avlm8slg-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\n9rm7n9wh1-{0}-ub07r2b239-ub07r2b239.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\o1qgru8i2w-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\djsjchyp9z-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\mremv4z0qv-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\jf98f5oosu-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\k8v4hgl72w-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\756628cl6o-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\plumv9mvsz-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\myagbo4nz8-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\hpu5m24w0k-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\zauuvvm3ho-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\x9kpwo0a0n-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vmserjc6c3-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\2o6n6yvhr4-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ub29sisbgh-{0}-06098lyss8-06098lyss8.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\1pmvuylmaf-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\lpmznurxaz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\y4wp70599k-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\krzswrb1lk-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j1cnbdtmem-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\unxh07mrl0-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\the4lawewy-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\gohokbqz9z-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\7lnenm6wkr-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\rvikrfgvwo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\kkqy47vedd-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ujgpjsp1yu-{0}-493y06b0oq-493y06b0oq.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\imwzie3xoq-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\lzlmwc6c8o-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\tubvtmhncr-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ll69a4c366-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\c5cbhpt86u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\40vtz4hf3a-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ozb7xaq99p-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\93334ebzzf-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\emr1f9b8eg-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\3lqz5j9hid-{0}-wvublzrdv8-wvublzrdv8.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ojifo9nqrz-{0}-5cl6jzyzps-5cl6jzyzps.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\khr5ksec3f-{0}-47otxtyo56-47otxtyo56.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\h3fhhykfjl-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\jnjbxhxkme-{0}-356vix0kms-356vix0kms.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vhpielk5cf-{0}-83jwlth58m-83jwlth58m.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\cg7bfh9ee0-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\2lkjvxprrl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\r34nmv33f9-{0}-ag7o75518u-ag7o75518u.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\5zuwk0xhh0-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\b4p9btb6a3-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\g0clyw202e-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\xsjuya4gfk-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\wmrwrv14as-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\xt30tgii2m-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\uhmze1ng08-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\bgw4ggqikn-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8o22td9kpf-{0}-0gshpf8j8c-0gshpf8j8c.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8w624lhc48-{0}-0gshpf8j8c-0gshpf8j8c.gz
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.build.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.development.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\swae.build.ex.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\Advocate.DEF9F90F.Up2Date
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\refint\AdvocateWebApp.dll
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.pdb
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.genruntimeconfig.cache
+D:\Sudhir_data\New folder\all\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\ref\AdvocateWebApp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\appsettings.Development.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\appsettings.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\libman.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.staticwebassets.endpoints.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.staticwebassets.runtime.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.exe
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.deps.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.runtimeconfig.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\AdvocateWebApp.pdb
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Server.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Web.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cors.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Features.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Results.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Identity.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Metadata.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Rewrite.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Session.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebSockets.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.CSharp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Memory.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Features.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Http.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Stores.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Console.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Debug.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.ObjectPool.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.Validation.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Extensions.WebEncoders.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.JSInterop.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Net.Http.Headers.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.VisualBasic.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.VisualBasic.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Win32.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\Microsoft.Win32.Registry.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\mscorlib.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\netstandard.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.AppContext.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Buffers.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.Concurrent.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.Immutable.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.NonGeneric.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Collections.Specialized.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.Annotations.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.DataAnnotations.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.EventBasedAsync.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ComponentModel.TypeConverter.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Configuration.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Console.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Data.Common.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Data.DataSetExtensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Data.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Contracts.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Debug.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.DiagnosticSource.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.EventLog.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.FileVersionInfo.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Process.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.StackTrace.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Tools.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.TraceSource.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Diagnostics.Tracing.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Drawing.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Drawing.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Dynamic.Runtime.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Formats.Asn1.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Formats.Cbor.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Formats.Tar.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Globalization.Calendars.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Globalization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Globalization.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.Brotli.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.FileSystem.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Compression.ZipFile.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.AccessControl.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.DriveInfo.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.FileSystem.Watcher.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.IsolatedStorage.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.MemoryMappedFiles.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Pipelines.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Pipes.AccessControl.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.Pipes.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.IO.UnmanagedMemoryStream.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.AsyncEnumerable.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.Expressions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.Parallel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Linq.Queryable.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Memory.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Http.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Http.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.HttpListener.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Mail.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.NameResolution.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.NetworkInformation.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Ping.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Quic.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Requests.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Security.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.ServerSentEvents.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.ServicePoint.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.Sockets.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebClient.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebHeaderCollection.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebProxy.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebSockets.Client.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Net.WebSockets.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Numerics.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Numerics.Vectors.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ObjectModel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.DispatchProxy.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Emit.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Emit.ILGeneration.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Emit.Lightweight.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Metadata.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Reflection.TypeExtensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Resources.Reader.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Resources.ResourceManager.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Resources.Writer.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.VisualC.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Handles.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.InteropServices.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.InteropServices.JavaScript.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Intrinsics.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Loader.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Numerics.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Formatters.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Runtime.Serialization.Xml.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.AccessControl.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Claims.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Algorithms.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Cng.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Csp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Encoding.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.OpenSsl.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Primitives.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.X509Certificates.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Cryptography.Xml.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Principal.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.Principal.Windows.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Security.SecureString.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ServiceModel.Web.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ServiceProcess.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encoding.CodePages.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encoding.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encoding.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Encodings.Web.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Text.RegularExpressions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.AccessControl.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Channels.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Overlapped.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.RateLimiting.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.Dataflow.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Tasks.Parallel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Thread.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.ThreadPool.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Threading.Timer.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Transactions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Transactions.Local.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.ValueTuple.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Web.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Web.HttpUtility.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Windows.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.Linq.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.ReaderWriter.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.Serialization.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XDocument.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XmlDocument.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XmlSerializer.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XPath.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\System.Xml.XPath.XDocument.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\refs\WindowsBase.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Azure.Core.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Azure.Identity.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Humanizer.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.UI.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.ClientModel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.CodeDom.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Memory.Data.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\DataAccess.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Models.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Utility.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\DataAccess.pdb
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Models.pdb
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\bin\Debug\net10.0\Utility.pdb
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.csproj.AssemblyReference.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.AssemblyInfoInputs.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.AssemblyInfo.cs
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.csproj.CoreCompileInputs.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.MvcApplicationPartsAssemblyInfo.cs
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.MvcApplicationPartsAssemblyInfo.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.RazorAssemblyInfo.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.RazorAssemblyInfo.cs
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.sourcelink.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\scopedcss\bundle\AdvocateWebApp.styles.css
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\scopedcss\projectbundle\AdvocateWebApp.bundle.scp.css
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yaqu68f3dq-{0}-uq7z9i6f3v-uq7z9i6f3v.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vq1s7k3v8g-{0}-muaqsp0a57-muaqsp0a57.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\6e2eo5ugt9-{0}-3rq7yg9a68-3rq7yg9a68.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\twjdbp5jxb-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\p3al6yjbyu-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\a5umg7d6a2-{0}-zqltuijmmh-zqltuijmmh.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\r1hx92fm6i-{0}-026e6kk7rh-026e6kk7rh.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\naurinmf3w-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\x8ia8triur-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\5y7i472acq-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\kkyaj7571g-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\gz7tj1wkm2-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yjx3rvwxaq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ibau9tkmlb-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\70avlm8slg-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\n9rm7n9wh1-{0}-ub07r2b239-ub07r2b239.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\o1qgru8i2w-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\djsjchyp9z-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\mremv4z0qv-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\jf98f5oosu-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\k8v4hgl72w-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\756628cl6o-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\plumv9mvsz-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\myagbo4nz8-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\hpu5m24w0k-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\zauuvvm3ho-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\x9kpwo0a0n-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vmserjc6c3-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\2o6n6yvhr4-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ub29sisbgh-{0}-06098lyss8-06098lyss8.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\1pmvuylmaf-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\lpmznurxaz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\y4wp70599k-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\krzswrb1lk-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j1cnbdtmem-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\unxh07mrl0-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\the4lawewy-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\gohokbqz9z-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\7lnenm6wkr-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\rvikrfgvwo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\kkqy47vedd-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ujgpjsp1yu-{0}-493y06b0oq-493y06b0oq.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\imwzie3xoq-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\lzlmwc6c8o-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\tubvtmhncr-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ll69a4c366-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\c5cbhpt86u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\40vtz4hf3a-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ozb7xaq99p-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\93334ebzzf-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\emr1f9b8eg-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\3lqz5j9hid-{0}-wvublzrdv8-wvublzrdv8.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\ojifo9nqrz-{0}-5cl6jzyzps-5cl6jzyzps.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\khr5ksec3f-{0}-47otxtyo56-47otxtyo56.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\h3fhhykfjl-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\jnjbxhxkme-{0}-356vix0kms-356vix0kms.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vhpielk5cf-{0}-83jwlth58m-83jwlth58m.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\cg7bfh9ee0-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\2lkjvxprrl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\r34nmv33f9-{0}-ag7o75518u-ag7o75518u.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\5zuwk0xhh0-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\b4p9btb6a3-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\g0clyw202e-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\xsjuya4gfk-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\wmrwrv14as-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\xt30tgii2m-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\uhmze1ng08-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\bgw4ggqikn-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8o22td9kpf-{0}-0gshpf8j8c-0gshpf8j8c.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\8w624lhc48-{0}-0gshpf8j8c-0gshpf8j8c.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.build.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.development.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\swae.build.ex.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\Advocate.DEF9F90F.Up2Date
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\refint\AdvocateWebApp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.pdb
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.genruntimeconfig.cache
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\ref\AdvocateWebApp.dll
