@@ -3,6 +3,9 @@
 @{
     ViewData["Title"] = Model?.MetaTitle ?? Model?.Title ?? "Insight Article";
 }
+@section Styles {
+    <link rel="stylesheet" href="~/css/Insight.css" asp-append-version="true" />
+}
 
 <div class="container-fluid px-1 px-md-3 my-3">
     <div class="row g-3">

@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdvocateWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f97707c3b127a1502ebf9e3bc9d50d6c491705a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6118d7948a3d90ad970028de4b008f0d0753e701")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdvocateWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdvocateWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

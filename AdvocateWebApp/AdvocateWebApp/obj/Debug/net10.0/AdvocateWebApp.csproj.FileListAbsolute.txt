@@ -2380,7 +2380,6 @@ E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Deb
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
-E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yaqu68f3dq-{0}-uq7z9i6f3v-uq7z9i6f3v.gz
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\vq1s7k3v8g-{0}-muaqsp0a57-muaqsp0a57.gz
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\6e2eo5ugt9-{0}-3rq7yg9a68-3rq7yg9a68.gz
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\twjdbp5jxb-{0}-61n19gt1b8-61n19gt1b8.gz
@@ -2462,3 +2461,6 @@ E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Deb
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.pdb
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\AdvocateWebApp.genruntimeconfig.cache
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\ref\AdvocateWebApp.dll
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\f63ggzluay-{0}-k2bvmbefzf-k2bvmbefzf.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\j5d9whl0ed-{0}-b3xbfmm8am-b3xbfmm8am.gz
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\obj\Debug\net10.0\compressed\yaqu68f3dq-{0}-bofqf0fbfh-bofqf0fbfh.gz

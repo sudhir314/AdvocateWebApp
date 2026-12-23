@@ -1,0 +1,692 @@
+﻿@{
+    ViewData["Title"] = "Appointment Guide";
+}
+
+@section Styles {
+    <style>
+        .counsel-guide-section {
+            background-color: #f4f6f9;
+            min-height: 75vh;
+        }
+
+        .counsel-eyebrow {
+            font-size: 0.76rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #9a7b3c;
+            font-weight: 700;
+        }
+
+        .counsel-heading {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #141e28;
+            font-weight: 700;
+        }
+
+        .counsel-divider {
+            width: 64px;
+            height: 2px;
+            background-color: #9a7b3c;
+        }
+
+        .counsel-card {
+            border: 1px solid #dde3ea;
+            border-radius: 0.65rem;
+            background-color: #ffffff;
+        }
+
+        .counsel-step-card {
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+
+        .counsel-step-card:hover,
+        .counsel-step-card:focus-visible {
+            transform: translateY(-3px);
+            box-shadow: 0 0.75rem 1.5rem rgba(20, 30, 40, 0.08);
+            border-color: #9a7b3c;
+            outline: none;
+        }
+
+        .counsel-step-badge {
+            width: 40px;
+            height: 40px;
+            border-radius: 0.45rem;
+            background-color: #141e28;
+            color: #e3c485;
+            font-weight: 700;
+            font-family: 'Playfair Display', Georgia, serif;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* Upgraded Audio Recording Card */
+        .voice-card {
+            background: #ffffff;
+            border: 1px solid #dde3ea;
+            border-top: 4px solid #9a7b3c;
+            border-radius: 0.75rem;
+            overflow: hidden;
+        }
+
+        .voice-left-panel {
+            background: linear-gradient(145deg, #141e28 0%, #1e2d3b 100%);
+            color: #ffffff;
+        }
+
+        .voice-icon-circle {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(227, 196, 133, 0.16);
+            border: 1px solid rgba(227, 196, 133, 0.45);
+            color: #e3c485;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .voice-feature-list li {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.88rem;
+            margin-bottom: 0.55rem;
+        }
+
+        .voice-recorder-box {
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 0.75rem;
+            padding: 1.35rem 1rem;
+        }
+
+        .voice-timer-badge {
+            font-family: monospace;
+            font-size: 0.9rem;
+            font-weight: 700;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            background: #e2e8f0;
+            color: #141e28;
+        }
+
+        .voice-timer-badge.is-recording {
+            background: #fee2e2;
+            color: #b91c1c;
+        }
+
+        /* Big Round Animated Mic Stage */
+        .mic-stage {
+            position: relative;
+            width: 116px;
+            height: 116px;
+            margin: 0 auto 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mic-pulse-ring {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px solid rgba(220, 38, 38, 0.55);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .mic-circle-btn {
+            position: relative;
+            z-index: 2;
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            border: 3px solid #9a7b3c;
+            background: linear-gradient(145deg, #141e28 0%, #243445 100%);
+            color: #e3c485;
+            font-size: 2.15rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 24px rgba(20, 30, 40, 0.18);
+            transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .mic-circle-btn:hover:not(:disabled) {
+            transform: scale(1.05);
+            border-color: #e3c485;
+            color: #ffffff;
+        }
+
+        .mic-circle-btn.is-recording {
+            background: linear-gradient(145deg, #b91c1c 0%, #dc2626 100%);
+            border-color: #fecaca;
+            color: #ffffff;
+        }
+
+        .voice-recorder-box.is-recording .mic-pulse-ring {
+            animation: micRipple 1.6s infinite ease-out;
+        }
+
+        .voice-recorder-box.is-recording .mic-pulse-ring.ring-2 {
+            animation-delay: 0.8s;
+        }
+
+        @@keyframes micRipple {
+            0% {
+                transform: scale(0.76);
+                opacity: 0.85;
+            }
+            100% {
+                transform: scale(1.24);
+                opacity: 0;
+            }
+        }
+
+        .btn-counsel-primary {
+            background-color: #141e28;
+            border-color: #141e28;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .btn-counsel-primary:hover:not(:disabled) {
+            background-color: #243445;
+            border-color: #243445;
+            color: #ffffff;
+        }
+
+        .btn-counsel-gold {
+            background-color: #9a7b3c;
+            border-color: #9a7b3c;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .btn-counsel-gold:hover:not(:disabled) {
+            background-color: #b08d47;
+            border-color: #b08d47;
+            color: #ffffff;
+        }
+
+        .counsel-modal-header {
+            background-color: #141e28;
+            color: #ffffff;
+            border-bottom: 2px solid #9a7b3c;
+        }
+    </style>
+}
+
+<section class="counsel-guide-section py-5">
+    <div class="container py-2">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <div class="counsel-eyebrow mb-2">Consultation Process</div>
+            <h1 class="counsel-heading h2 mb-2">How to Request an Appointment</h1>
+            <div class="counsel-divider mx-auto mb-3"></div>
+            <p class="text-muted mx-auto mb-0" style="max-width: 660px;">
+                Review the steps below before booking with the chambers of Advocate Ashish Kaushik. Select any step for detailed chamber instructions.
+            </p>
+        </div>
+
+        <!-- Step Cards -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="counsel-card counsel-step-card p-4 h-100 shadow-sm d-flex flex-column justify-content-between"
+                     role="button"
+                     tabindex="0"
+                     data-step-key="conflict">
+                    <div>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="counsel-step-badge">01</span>
+                            <h2 class="h5 counsel-heading mb-0">Conflict &amp; Scope Check</h2>
+                        </div>
+                        <p class="text-muted small mb-3">
+                            Share party names, court jurisdiction, and a concise summary so the chambers can complete conflict clearance.
+                        </p>
+                    </div>
+                    <span class="small fw-semibold" style="color: #9a7b3c;">
+                        View instructions <i class="bi bi-arrow-right ms-1"></i>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="counsel-card counsel-step-card p-4 h-100 shadow-sm d-flex flex-column justify-content-between"
+                     role="button"
+                     tabindex="0"
+                     data-step-key="documents">
+                    <div>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="counsel-step-badge">02</span>
+                            <h2 class="h5 counsel-heading mb-0">Document Preparation</h2>
+                        </div>
+                        <p class="text-muted small mb-3">
+                            Organize FIR copies, notices, pleadings, orders, or agreements chronologically before your consultation slot.
+                        </p>
+                    </div>
+                    <span class="small fw-semibold" style="color: #9a7b3c;">
+                        View instructions <i class="bi bi-arrow-right ms-1"></i>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="counsel-card counsel-step-card p-4 h-100 shadow-sm d-flex flex-column justify-content-between"
+                     role="button"
+                     tabindex="0"
+                     data-step-key="scheduling">
+                    <div>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="counsel-step-badge">03</span>
+                            <h2 class="h5 counsel-heading mb-0">Confirmation &amp; Slot</h2>
+                        </div>
+                        <p class="text-muted small mb-3">
+                            Our legal desk confirms chamber or virtual consultation timings (Monday–Saturday, 9:30 AM – 6:30 PM).
+                        </p>
+                    </div>
+                    <span class="small fw-semibold" style="color: #9a7b3c;">
+                        View instructions <i class="bi bi-arrow-right ms-1"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prominent Voice Assistance Card -->
+        <div class="voice-card shadow-sm mb-4">
+            <div class="row g-0">
+                <!-- Left Info Panel -->
+                <div class="col-lg-5 voice-left-panel p-4 p-md-5 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="voice-icon-circle mb-3">
+                            <i class="bi bi-mic-fill"></i>
+                        </div>
+                        <div class="counsel-eyebrow mb-2" style="color: #e3c485;">Voice Assistance</div>
+                        <h2 class="h4 text-white mb-2" style="font-family: 'Playfair Display', Georgia, serif;">
+                            Record Your Case Summary by Audio
+                        </h2>
+                        <p class="small mb-4" style="color: rgba(255,255,255,0.78);">
+                            Unable to type or prefer explaining in your own voice? Simply enter your details and send a short voice note directly to the chambers.
+                        </p>
+                        <ul class="list-unstyled voice-feature-list mb-0">
+                            <li><i class="bi bi-check-circle-fill me-2" style="color: #e3c485;"></i>No typing needed — speak naturally</li>
+                            <li><i class="bi bi-check-circle-fill me-2" style="color: #e3c485;"></i>Preview your audio before sending</li>
+                            <li><i class="bi bi-shield-lock-fill me-2" style="color: #e3c485;"></i>Stored securely for chamber review</li>
+                        </ul>
+                    </div>
+                    <div class="pt-3 mt-4 border-top border-secondary small" style="color: rgba(255,255,255,0.68);">
+                        Max recording size: 15 MB &bull; Required: Name &amp; Mobile
+                    </div>
+                </div>
+
+                <!-- Right Form & Recorder Panel -->
+                <div class="col-lg-7 p-4 p-md-5 bg-white">
+                    <form id="voiceInquiryForm" method="post" enctype="multipart/form-data" novalidate>
+                        @Html.AntiForgeryToken()
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-sm-6">
+                                <label for="callerName" class="form-label fw-semibold small text-dark">
+                                    Full Name <span class="text-danger">*</span>
+                                </label>
+                                <input type="text" id="callerName" name="callerName" class="form-control"
+                                       placeholder="Enter your full name" maxlength="120" required />
+                            </div>
+                            <div class="col-sm-6">
+                                <label for="callerPhone" class="form-label fw-semibold small text-dark">
+                                    Mobile Number <span class="text-danger">*</span>
+                                </label>
+                                <input type="tel" id="callerPhone" name="callerPhone" class="form-control"
+                                       placeholder="e.g. 9876543210" maxlength="15" required />
+                            </div>
+                        </div>
+
+                        <div id="voiceRecorderBox" class="voice-recorder-box mb-3 text-center">
+                            <div class="d-flex align-items-center justify-content-between mb-2">
+                                <span id="recordingStatus" class="small fw-medium text-secondary text-start">
+                                    <i class="bi bi-info-circle me-1"></i>Tap the mic to start recording.
+                                </span>
+                                <span id="recordingTimer" class="voice-timer-badge">00:00</span>
+                            </div>
+
+                            <div class="mic-stage">
+                                <span class="mic-pulse-ring"></span>
+                                <span class="mic-pulse-ring ring-2"></span>
+                                <button type="button" id="btnToggleRecord" class="mic-circle-btn" aria-label="Start recording">
+                                    <i id="micIcon" class="bi bi-mic-fill"></i>
+                                </button>
+                            </div>
+
+                            <div id="micActionLabel" class="small fw-semibold text-dark mb-2">Tap to Start Recording</div>
+
+                            <button type="button" id="btnResetRecord" class="btn btn-outline-secondary btn-sm px-3 d-none">
+                                <i class="bi bi-arrow-counterclockwise me-1"></i>Re-record
+                            </button>
+
+                            <audio id="audioPreview" controls class="w-100 mt-3 d-none"></audio>
+                        </div>
+
+                        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                            <span class="small text-muted">Speak clearly about your court matter and urgency.</span>
+                            <button type="submit" id="btnSendAudio" class="btn btn-counsel-gold px-4 py-2" disabled>
+                                <i class="bi bi-send-fill me-1"></i>Submit Voice Inquiry
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Proceed to Manual Form -->
+        <div class="counsel-card p-4 shadow-sm d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+            <div class="small text-muted">
+                Direct Desk:
+                <a href="tel:+917777040804" class="fw-semibold text-decoration-none" style="color: #141e28;">+91 77770-40804</a>
+                <span class="mx-2">|</span>
+                <a href="mailto:ashishkumarkaushik0001@gmail.com" class="fw-semibold text-decoration-none" style="color: #9a7b3c;">ashishkumarkaushik0001@gmail.com</a>
+            </div>
+            <a asp-area="Client" asp-controller="Home" asp-action="ContactForm" class="btn btn-counsel-primary px-4 py-2">
+                Prefer to submit your details manually <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Step Instructions Modal -->
+<div class="modal fade" id="stepInstructionsModal" tabindex="-1" aria-labelledby="stepModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header counsel-modal-header">
+                <h5 class="modal-title" id="stepModalTitle" style="font-family: 'Playfair Display', Georgia, serif;">Step Instructions</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <ul id="stepInstructionsList" class="list-group list-group-flush mb-3"></ul>
+                <div class="alert alert-light border small text-muted mb-0">
+                    <i class="bi bi-shield-check me-1" style="color: #9a7b3c;"></i>
+                    Submitting an inquiry or voice note does not by itself establish an advocate-client relationship.
+                </div>
+            </div>
+            <div class="modal-footer bg-light">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                <a asp-area="Client" asp-controller="Home" asp-action="ContactForm" class="btn btn-counsel-primary">
+                    Prefer to submit your details manually
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        (function () {
+            const stepData = {
+                conflict: {
+                    title: "Step 01: Conflict & Scope Check — Instructions",
+                    items: [
+                        "State the full names of all parties involved and opposite counsel if already known.",
+                        "Mention the court or forum (for example, Punjab & Haryana High Court, District Court, or Tribunal).",
+                        "Do not share passwords, OTPs, or confidential banking credentials."
+                    ]
+                },
+                documents: {
+                    title: "Step 02: Document Preparation — Instructions",
+                    items: [
+                        "Arrange FIRs, notices, pleadings, contracts, and previous orders in chronological order.",
+                        "Highlight limitation deadlines, upcoming hearing dates, or statutory notice periods.",
+                        "Provide clear PDF scans or photocopies during review rather than unbacked originals."
+                    ]
+                },
+                scheduling: {
+                    title: "Step 03: Confirmation & Slot — Instructions",
+                    items: [
+                        "Chamber consultations operate Monday through Saturday, 9:30 AM to 6:30 PM.",
+                        "Our legal desk confirms whether your slot is in-person at Sector 1, Chandigarh or scheduled remotely.",
+                        "For urgent matters, call +91 77770-40804 after submitting your inquiry."
+                    ]
+                }
+            };
+
+            const modalElement = document.getElementById("stepInstructionsModal");
+            const modalTitle = document.getElementById("stepModalTitle");
+            const modalList = document.getElementById("stepInstructionsList");
+            const bsModal = modalElement ? new bootstrap.Modal(modalElement) : null;
+
+            function openStepModal(key) {
+                const info = stepData[key];
+                if (!info || !bsModal) return;
+                modalTitle.textContent = info.title;
+                modalList.innerHTML = info.items
+                    .map(text => `<li class="list-group-item px-0"><i class="bi bi-check2-circle me-2" style="color: #9a7b3c;"></i>${text}</li>`)
+                    .join("");
+                bsModal.show();
+            }
+
+            document.querySelectorAll(".counsel-step-card[data-step-key]").forEach(card => {
+                const key = card.getAttribute("data-step-key");
+                card.addEventListener("click", () => openStepModal(key));
+                card.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        openStepModal(key);
+                    }
+                });
+            });
+
+            // Voice Recording Logic
+            const recorderBox = document.getElementById("voiceRecorderBox");
+            const btnToggle = document.getElementById("btnToggleRecord");
+            const micIcon = document.getElementById("micIcon");
+            const micLabel = document.getElementById("micActionLabel");
+            const btnReset = document.getElementById("btnResetRecord");
+            const btnSend = document.getElementById("btnSendAudio");
+            const statusEl = document.getElementById("recordingStatus");
+            const timerEl = document.getElementById("recordingTimer");
+            const previewEl = document.getElementById("audioPreview");
+            const voiceForm = document.getElementById("voiceInquiryForm");
+            const nameInput = document.getElementById("callerName");
+            const phoneInput = document.getElementById("callerPhone");
+
+            let mediaRecorder = null;
+            let audioChunks = [];
+            let recordedBlob = null;
+            let timerInterval = null;
+            let secondsElapsed = 0;
+            let isRecording = false;
+
+            function formatTime(sec) {
+                const m = String(Math.floor(sec / 60)).padStart(2, "0");
+                const s = String(sec % 60).padStart(2, "0");
+                return `${m}:${s}`;
+            }
+
+            function startTimer() {
+                secondsElapsed = 0;
+                timerEl.textContent = "00:00";
+                timerEl.classList.add("is-recording");
+                timerInterval = setInterval(() => {
+                    secondsElapsed++;
+                    timerEl.textContent = formatTime(secondsElapsed);
+                }, 1000);
+            }
+
+            function stopTimer() {
+                clearInterval(timerInterval);
+                timerInterval = null;
+                timerEl.classList.remove("is-recording");
+            }
+
+            function setRecordingVisual(active) {
+                isRecording = active;
+                recorderBox.classList.toggle("is-recording", active);
+                btnToggle.classList.toggle("is-recording", active);
+                btnToggle.setAttribute("aria-label", active ? "Stop recording" : "Start recording");
+                micIcon.className = active ? "bi bi-stop-fill" : "bi bi-mic-fill";
+                micLabel.textContent = active ? "Tap to Stop Recording" : "Tap to Start Recording";
+            }
+
+            function resetRecording() {
+                stopTimer();
+                setRecordingVisual(false);
+                recordedBlob = null;
+                audioChunks = [];
+                previewEl.src = "";
+                previewEl.classList.add("d-none");
+                btnReset.classList.add("d-none");
+                btnToggle.disabled = false;
+                btnSend.disabled = true;
+                timerEl.textContent = "00:00";
+                statusEl.innerHTML = `<i class="bi bi-info-circle me-1"></i>Tap the mic to start recording.`;
+            }
+
+            btnReset.addEventListener("click", resetRecording);
+
+            if (!navigator.mediaDevices || !window.MediaRecorder) {
+                statusEl.textContent = "Audio recording is not supported in this browser. Please use the manual form.";
+                btnToggle.disabled = true;
+                micLabel.textContent = "Unsupported Browser";
+            } else {
+                btnToggle.addEventListener("click", async () => {
+                    if (!isRecording) {
+                        try {
+                            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                            audioChunks = [];
+                            recordedBlob = null;
+                            mediaRecorder = new MediaRecorder(stream);
+
+                            mediaRecorder.ondataavailable = (event) => {
+                                if (event.data && event.data.size > 0) {
+                                    audioChunks.push(event.data);
+                                }
+                            };
+
+                            mediaRecorder.onstop = () => {
+                                stream.getTracks().forEach(track => track.stop());
+                                stopTimer();
+                                setRecordingVisual(false);
+                                recordedBlob = new Blob(audioChunks, { type: mediaRecorder.mimeType || "audio/webm" });
+                                previewEl.src = URL.createObjectURL(recordedBlob);
+                                previewEl.classList.remove("d-none");
+                                btnReset.classList.remove("d-none");
+                                btnSend.disabled = false;
+                                statusEl.innerHTML = `<i class="bi bi-check-circle-fill text-success me-1"></i>Recording ready. Preview below and click Submit.`;
+                            };
+
+                            mediaRecorder.start();
+                            startTimer();
+                            setRecordingVisual(true);
+                            btnReset.classList.add("d-none");
+                            btnSend.disabled = true;
+                            statusEl.innerHTML = `<i class="bi bi-record-circle-fill text-danger me-1"></i>Recording in progress...`;
+                        } catch {
+                            setRecordingVisual(false);
+                            Swal.fire({
+                                icon: "error",
+                                title: "Microphone Access Denied",
+                                text: "Please allow microphone permission in your browser settings to record audio.",
+                                confirmButtonColor: "#141e28"
+                            });
+                        }
+                    } else if (mediaRecorder && mediaRecorder.state !== "inactive") {
+                        mediaRecorder.stop();
+                    }
+                });
+
+                voiceForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+
+                    const callerName = nameInput.value.trim();
+                    const callerPhone = phoneInput.value.trim();
+
+                    if (callerName.length < 2) {
+                        Swal.fire({
+                            icon: "warning",
+                            title: "Name Required",
+                            text: "Please enter your full name before submitting.",
+                            confirmButtonColor: "#141e28"
+                        });
+                        nameInput.focus();
+                        return;
+                    }
+
+                    if (!/^[0-9+\-\s]{10,15}$/.test(callerPhone)) {
+                        Swal.fire({
+                            icon: "warning",
+                            title: "Valid Mobile Required",
+                            text: "Please enter a valid 10-digit mobile number.",
+                            confirmButtonColor: "#141e28"
+                        });
+                        phoneInput.focus();
+                        return;
+                    }
+
+                    if (!recordedBlob) {
+                        Swal.fire({
+                            icon: "warning",
+                            title: "No Audio Recorded",
+                            text: "Please record your voice message before submitting.",
+                            confirmButtonColor: "#141e28"
+                        });
+                        return;
+                    }
+
+                    btnSend.disabled = true;
+                    Swal.fire({
+                        title: "Uploading Voice Inquiry...",
+                        text: "Please wait while we securely save your recording.",
+                        allowOutsideClick: false,
+                        didOpen: () => Swal.showLoading()
+                    });
+
+                    const tokenInput = voiceForm.querySelector('input[name="__RequestVerificationToken"]');
+                    const formData = new FormData();
+                    formData.append("audioFile", recordedBlob, "voice-inquiry.webm");
+                    formData.append("callerName", callerName);
+                    formData.append("callerPhone", callerPhone);
+
+                    try {
+                        const response = await fetch('@Url.Action("UploadVoiceInquiry", "Home", new { area = "Client" })', {
+                            method: "POST",
+                            headers: tokenInput ? { "RequestVerificationToken": tokenInput.value } : {},
+                            body: formData
+                        });
+
+                        const data = await response.json();
+
+                        if (response.ok) {
+                            await Swal.fire({
+                                icon: "success",
+                                title: "Submitted Successfully",
+                                text: data.message,
+                                confirmButtonColor: "#141e28"
+                            });
+                            voiceForm.reset();
+                            resetRecording();
+                        } else {
+                            btnSend.disabled = false;
+                            Swal.fire({
+                                icon: "error",
+                                title: "Submission Failed",
+                                text: data.message || "Could not upload your voice inquiry. Please try again.",
+                                confirmButtonColor: "#141e28"
+                            });
+                        }
+                    } catch {
+                        btnSend.disabled = false;
+                        Swal.fire({
+                            icon: "error",
+                            title: "Network Error",
+                            text: "Something went wrong while uploading your audio. Please try again.",
+                            confirmButtonColor: "#141e28"
+                        });
+                    }
+                });
+            }
+        })();
+    </script>
+}

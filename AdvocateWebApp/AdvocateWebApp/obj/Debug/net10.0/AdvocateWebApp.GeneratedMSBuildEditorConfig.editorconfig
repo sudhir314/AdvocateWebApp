@@ -35,6 +35,10 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2hhdFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
+[E:/All_projects_live/locked/AdvocateWebApp/AdvocateWebApp/AdvocateWebApp/Areas/Admin/Views/Inquiries/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcSW5xdWlyaWVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [E:/All_projects_live/locked/AdvocateWebApp/AdvocateWebApp/AdvocateWebApp/Areas/Admin/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
@@ -45,6 +49,14 @@ build_metadata.AdditionalFiles.CssScope =
 
 [E:/All_projects_live/locked/AdvocateWebApp/AdvocateWebApp/AdvocateWebApp/Areas/Client/Views/About/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQ2xpZW50XFZpZXdzXEFib3V0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/All_projects_live/locked/AdvocateWebApp/AdvocateWebApp/AdvocateWebApp/Areas/Client/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQ2xpZW50XFZpZXdzXEhvbWVcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/All_projects_live/locked/AdvocateWebApp/AdvocateWebApp/AdvocateWebApp/Areas/Client/Views/Home/ContactForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQ2xpZW50XFZpZXdzXEhvbWVcQ29udGFjdEZvcm0uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [E:/All_projects_live/locked/AdvocateWebApp/AdvocateWebApp/AdvocateWebApp/Areas/Client/Views/Home/Index.cshtml]

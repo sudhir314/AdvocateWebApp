@@ -17,6 +17,7 @@ E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\css\Insight.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\jquery\dist\jquery.min.js
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
@@ -25,6 +26,7 @@ E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\css\PracticeArea.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
@@ -66,6 +68,8 @@ E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\css\about.css
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
 E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\css\Insight.css
+wwwroot\css\PracticeArea.css
 wwwroot\css\about.css
 wwwroot\css\home.css
 wwwroot\css\site.css

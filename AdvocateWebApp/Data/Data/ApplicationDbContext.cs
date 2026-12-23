@@ -10,5 +10,9 @@ namespace AdvocateWebApp.DataAccess.Data
         public DbSet<PracticeAreaService> PracticeAreaServices { get; set; }
 
         public DbSet<InsightArticle> InsightArticles { get; set; }
+
+        public DbSet<ContactInquiry> ContactInquiries { get; set; }
+
+        public DbSet<VoiceInquiry> VoiceInquiries { get; set; }
     }
 }

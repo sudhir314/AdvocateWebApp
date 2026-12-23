@@ -1,20 +1,15 @@
-﻿@using Microsoft.AspNetCore.Identity
-@inject UserManager<ApplicationUser> UserManager
-@using AdvocateWebApp.DataAccess.Data
+﻿@using AdvocateWebApp.DataAccess.Data
 
 @{
-    // Current Controller & Action route detect karne ke liye
     string currentController = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
     string currentAction = ViewContext.RouteData.Values["action"]?.ToString() ?? "";
 
-    // Normal links active check helper
     string IsActive(string controller, string action)
     {
         return (string.Equals(currentController, controller, StringComparison.OrdinalIgnoreCase) &&
                 string.Equals(currentAction, action, StringComparison.OrdinalIgnoreCase)) ? "active" : "";
     }
 
-    // Mega-menu slugs active check helper
     string IsSlugActive(string slug)
     {
         var routeValue = ViewContext.RouteData.Values["slug"]?.ToString();
@@ -23,21 +18,6 @@
 
         return string.Equals(currentSlug, slug, StringComparison.OrdinalIgnoreCase) ? "active" : "";
     }
-
-    // Fetch current logged-in user's full name from database if authenticated
-    string userFullName = "";
-    if (User.Identity?.IsAuthenticated == true)
-    {
-        var appUser = await UserManager.GetUserAsync(User);
-        if (appUser != null && !string.IsNullOrEmpty(appUser.FullName))
-        {
-            userFullName = appUser.FullName;
-        }
-        else if (!string.IsNullOrEmpty(User.Identity.Name))
-        {
-            userFullName = User.Identity.Name;
-        }
-    }
 }
 
 <!DOCTYPE html>
@@ -45,17 +25,19 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - AdvocateWebApp</title>
+    <title>@ViewData["Title"] - Advocate Ashish Kaushik</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/PracticeArea.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Insight.css" asp-append-version="true" />
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/lib/bootstrap-icons/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     @RenderSection("Styles", required: false)
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -71,34 +53,13 @@
                 </button>
 
                 <!-- 2. Brand / Logo -->
-                <a class="navbar-brand me-lg-4 me-0 fw-bold order-2 order-lg-1 custom-brand-center" href="@Url.Action("Index", "Home", new { area = "" })">
-                    <span>AdvocateWebApp</span>
+                <a class="navbar-brand me-lg-4 me-0 fw-bold order-2 order-lg-1 custom-brand-center d-flex align-items-center gap-2" href="@Url.Action("Index", "Home", new { area = "" })">
+                    <span class="d-none d-sm-inline"> Ashish Kaushik</span>
+                    <span class="d-inline d-sm-none">Ashish Kaushik</span>
                 </a>
 
-                <!-- 3. User Full Name Dropdown (Shows only when logged in, empty/hidden when logged out) -->
-                <div class="order-3 ms-auto ms-lg-2 me-0 me-lg-2">
-                    @if (User.Identity?.IsAuthenticated == true)
-                    {
-                        <div class="dropdown">
-                            <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle text-white fw-semibold px-2 py-1 rounded" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false" style="background-color: var(--accent-color, #1a2530);">
-                                <i class="bi bi-person-fill me-1"></i> @userFullName
-                            </a>
-                            <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 py-2" aria-labelledby="userDropdown">
-                                <li><span class="dropdown-item-text text-muted small fw-semibold border-bottom pb-1 mb-1">Signed in as<br /><strong class="text-dark">@userFullName</strong></span></li>
-                                <li><a class="dropdown-item py-1" href="@Url.Action("Index", "Dashboard", new { area = "Client" })"><i class="bi bi-speedometer2 me-2"></i> Client Dashboard</a></li>
-                                <li><hr class="dropdown-divider"></li>
-                                <li>
-                                    <form class="form-inline px-2" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
-                                        <button type="submit" class="dropdown-item py-1 text-danger w-100 text-start bg-transparent border-0"><i class="bi bi-box-arrow-right me-2"></i> Logout</button>
-                                    </form>
-                                </li>
-                            </ul>
-                        </div>
-                    }
-                </div>
-
-                <!-- 4. Nav Menu Items -->
-                <div class="collapse navbar-collapse justify-content-center order-4 order-lg-2 w-100" id="navbarNav">
+                <!-- 3. Nav Menu Items -->
+                <div class="collapse navbar-collapse justify-content-center order-3 order-lg-2 w-100" id="navbarNav">
                     <ul class="navbar-nav mt-3 mt-lg-0">
                         <li class="nav-item">
                             <a class="nav-link @IsActive("Home", "Index")" href="@Url.Action("Index", "Home", new { area = "" })">Home</a>
@@ -366,7 +327,7 @@
                                                     <li><a class="dropdown-item rounded py-1 @IsSlugActive("rules-in-service-law")" href="@Url.Action("Insight", "Insight", new { area = "Client", slug = "rules-in-service-law" })">Rules in Service Law</a></li>
                                                     <li><a class="dropdown-item rounded py-1 @IsSlugActive("supreme-court-updates")" href="@Url.Action("Insight", "Insight", new { area = "Client", slug = "supreme-court-updates" })">Updates of Supreme Court</a></li>
                                                     <li><a class="dropdown-item rounded py-1 @IsSlugActive("cheque-bounce-sec-138-procedure")" href="@Url.Action("Insight", "Insight", new { area = "Client", slug = "cheque-bounce-sec-138-procedure" })">Cheque Bounce (Sec 138)</a></li>
-                                                    <li><a class="dropdown-item rounded py-1 @IsSlugActive("mutual-vs-contested-divorce")" href="@Url.Action("Insight", "Insight", new { area = "Client", slug = "mutual-vs-contested-divorce" })">Divorce & Family Law Guide</a></li>
+                                                    <li><a class="dropdown-item rounded py-1 @IsSlugActive("mutual-vs-contested-divorce")" href="@Url.Action("Insight", "Insight", new { area = "Client", slug = "mutual-vs-contested-divorce" })">Divorce &amp; Family Law Guide</a></li>
                                                     <li><a class="dropdown-item rounded py-1 @IsSlugActive("consumer-court-complaint-guide")" href="@Url.Action("Insight", "Insight", new { area = "Client", slug = "consumer-court-complaint-guide" })">Consumer Court Redressal</a></li>
                                                 </ul>
                                             </div>
@@ -380,12 +341,9 @@
                             <a class="nav-link @IsActive("Home", "CrisisSupport")" href="#">24*7 Crisis Support</a>
                         </li>
 
-                        @if (User.Identity?.IsAuthenticated != true)
-                        {
-                            <li class="nav-item">
-                                <a class="nav-link @IsActive("Account", "Login")" href="@Url.Action("Login", "Account", new { area = "Identity" })">Login</a>
-                            </li>
-                        }
+                        <li class="nav-item">
+                            <a class="nav-link @IsActive("Home", "Contact")" href="@Url.Action("Contact", "Home", new { area = "Client" })">Contact</a>
+                        </li>
                     </ul>
                 </div>
 
@@ -411,7 +369,7 @@
             <div class="row g-4 mb-4">
                 <div class="col-12 col-sm-6 col-md-3">
                     <h5 class="text-white fw-bold mb-3">ABOUT THE FIRM</h5>
-                    <p class="text-white-50 small">About company details and vision.</p>
+                    <p class="text-white-50 small">Chambers of Advocate Ashish Kaushik — litigation and counsel at the Punjab &amp; Haryana High Court, Chandigarh.</p>
                 </div>
 
                 <div class="col-12 col-sm-6 col-md-3">
@@ -420,7 +378,9 @@
                         <li class="mb-2"><a href="@Url.Action("Index", "Home", new { area = "" })">Home</a></li>
                         <li class="mb-2"><a href="@Url.Action("About", "Home", new { area = "" })">About Us</a></li>
                         <li class="mb-2"><a href="@Url.Action("PracticeAreas", "Nav", new { area = "Client" })">Practice Areas</a></li>
-                        <li class="mb-2"><a href="#">Insights & Opportunities</a></li>
+                        <li class="mb-2"><a href="@Url.Action("Contact", "Home", new { area = "Client" })">Contact</a></li>
+                        <li class="mb-2"><a href="@Url.Action("Index", "Inquiries", new { area = "Admin" })">Client Inquiries</a></li>
+                        <li class="mb-2"><a href="#">Insights &amp; Opportunities</a></li>
                         <li class="mb-2"><a href="#">Careers</a></li>
                         <li class="mb-2"><a href="#">Privacy Policy</a></li>
                     </ul>
@@ -432,17 +392,25 @@
                         <i class="bi bi-geo-alt-fill text-white me-2 mt-1"></i>
                         <div>
                             <strong class="text-white">Office Address:</strong><br />
-                            123 High Court, Chandigarh City
+                             High Court, Chandigarh City
                         </div>
                     </address>
-                    <p class="text-white-50 small mb-1"><i class="bi bi-telephone-fill me-2 text-white"></i><strong>Phone:</strong> +91 98765 43210</p>
-                    <p class="text-white-50 small mb-3"><i class="bi bi-envelope-fill me-2 text-white"></i><strong>Email:</strong> example.com</p>
-                    <a class="btn btn-outline-light btn-sm get-directionBtn" href="#">Get Directions</a>
+                    <p class="text-white-50 small mb-1">
+                        <i class="bi bi-telephone-fill me-2 text-white"></i>
+                        <strong>Phone:</strong>
+                        <a href="tel:+917777040804" class="text-white-50 text-decoration-none">+91 77770-40804</a>
+                    </p>
+                    <p class="text-white-50 small mb-3">
+                        <i class="bi bi-envelope-fill me-2 text-white"></i>
+                        <strong>Email:</strong>
+                        <a href="mailto:ashishkumarkaushik0001@gmail.com" class="text-white-50 text-decoration-none">ashishkumarkaushik0001@gmail.com</a>
+                    </p>
+                    <a class="btn btn-outline-light btn-sm get-directionBtn" href="@Url.Action("Contact", "Home", new { area = "Client" })">Get Directions</a>
                 </div>
 
                 <div class="col-12 col-sm-6 col-md-3">
                     <h5 class="text-white fw-bold mb-3">LOCATION</h5>
-                    <p class="text-white-50 small mb-3">Find us at Punjab & Haryana High Court, Chandigarh.</p>
+                    <p class="text-white-50 small mb-3">Find us at Punjab &amp; Haryana High Court, Chandigarh.</p>
 
                     <div class="map-container rounded overflow-hidden shadow-sm">
                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3428.6239196055644!2d76.80416017480854!3d30.75706377457255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed176393f21b%3A0xe3eebbc027d18810!2sPunjab%20and%20Haryana%20High%20Court%20Chandigarh!5e0!3m2!1sen!2sin!4v1785062131567!5m2!1sen!2sin"
@@ -484,7 +452,7 @@
 
             <!-- Footer Bottom Note -->
             <div class="text-center pt-2">
-                <p class="text-white-50 mb-2 small">&copy; @DateTime.Now.Year AdvocateWebApp | High Court Lawyers. All rights reserved.</p>
+                <p class="text-white-50 mb-2 small">&copy; @DateTime.Now.Year Advocate Ashish Kaushik | High Court Counsel. All rights reserved.</p>
                 <div class="mb-2 footerSocialIcons">
                     <a href="#" class="me-3 fs-5" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                     <a href="#" class="me-3 fs-5" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
@@ -500,7 +468,7 @@
     <!-- REQUIRED SCRIPTS -->
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/js/site.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
 
     @RenderSection("Scripts", required: false)
 </body>

@@ -1,0 +1,233 @@
+﻿@model AdvocateWebApp.Models.ContactInquiry
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+@section Styles {
+    <style>
+        .counsel-contact-section {
+            background-color: #f8f9fa;
+            min-height: 75vh;
+        }
+
+        .counsel-eyebrow {
+            font-size: 0.78rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #9a7b3c;
+            font-weight: 600;
+        }
+
+        .counsel-heading {
+            font-family: 'Playfair Display', Georgia, serif;
+            color: #1a2530;
+            font-weight: 700;
+        }
+
+        .counsel-divider {
+            width: 64px;
+            height: 2px;
+            background-color: #9a7b3c;
+        }
+
+        .counsel-card {
+            border: 1px solid rgba(26, 37, 48, 0.08);
+            border-radius: 0.5rem;
+            background-color: #ffffff;
+        }
+
+        .counsel-info-panel {
+            background-color: #1a2530;
+            color: #ffffff;
+            border-radius: 0.5rem;
+            border: 1px solid rgba(212, 180, 117, 0.22);
+        }
+
+        .counsel-info-panel .text-muted-light {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .counsel-icon-box {
+            width: 40px;
+            height: 40px;
+            border-radius: 0.375rem;
+            background-color: rgba(154, 123, 60, 0.18);
+            color: #d4b475;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .counsel-form .form-label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #1a2530;
+        }
+
+        .counsel-form .form-control {
+            border-radius: 0.375rem;
+            border-color: #ced4da;
+            padding: 0.65rem 0.85rem;
+        }
+
+        .counsel-form .form-control:focus {
+            border-color: #1a2530;
+            box-shadow: 0 0 0 0.2rem rgba(26, 37, 48, 0.12);
+        }
+
+        .btn-counsel-primary {
+            background-color: #1a2530;
+            border-color: #1a2530;
+            color: #ffffff;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+        }
+
+        .btn-counsel-primary:hover {
+            background-color: #2c3e50;
+            border-color: #2c3e50;
+            color: #ffffff;
+        }
+    </style>
+}
+
+<section class="counsel-contact-section py-5">
+    <div class="container py-2">
+        <!-- Section Header -->
+        <div class="text-center mb-5">
+            <div class="counsel-eyebrow mb-2">Direct Consultation</div>
+            <h1 class="counsel-heading h2 mb-2">Contact The Counsel</h1>
+            <div class="counsel-divider mx-auto mb-3"></div>
+            <p class="text-muted mx-auto mb-0" style="max-width: 620px;">
+                Reach out to the chambers of Advocate Ashish Kaushik for case evaluations, litigation inquiries, and scheduled consultations.
+            </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+            <!-- Left Column: Chamber Information -->
+            <div class="col-lg-5">
+                <div class="counsel-info-panel p-4 p-md-5 h-100 shadow-sm d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="counsel-eyebrow mb-2" style="color: #d4b475;">Chambers</div>
+                        <h2 class="h4 text-white mb-3" style="font-family: 'Playfair Display', Georgia, serif;">
+                            Office &amp; Court Details
+                        </h2>
+                        <p class="text-muted-light small mb-4">
+                            All inquiries are handled with strict confidentiality. Avoid sharing sensitive account credentials or privileged originals before conflict review.
+                        </p>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="counsel-icon-box"><i class="bi bi-geo-alt"></i></div>
+                            <div>
+                                <div class="fw-semibold small text-white">Address</div>
+                                <div class="text-muted-light small">Punjab &amp; Haryana High Court, Sector 1, Chandigarh</div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="counsel-icon-box"><i class="bi bi-telephone"></i></div>
+                            <div>
+                                <div class="fw-semibold small text-white">Phone</div>
+                                <a href="tel:+917777040804" class="text-muted-light small text-decoration-none">+91 77770-40804</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3 mb-4">
+                            <div class="counsel-icon-box"><i class="bi bi-envelope"></i></div>
+                            <div>
+                                <div class="fw-semibold small text-white">Email</div>
+                                <a href="mailto:ashishkumarkaushik0001@gmail.com" class="text-muted-light small text-decoration-none text-break">ashishkumarkaushik0001@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="counsel-icon-box"><i class="bi bi-clock"></i></div>
+                            <div>
+                                <div class="fw-semibold small text-white">Chamber Hours</div>
+                                <div class="text-muted-light small">Monday – Saturday, 9:30 AM – 6:30 PM</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border-top border-secondary pt-3 mt-4 small text-muted-light">
+                        <i class="bi bi-shield-check me-1" style="color: #d4b475;"></i>
+                        Submitting an inquiry does not by itself establish an advocate-client relationship.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Inquiry Form -->
+            <div class="col-lg-7">
+                <div class="counsel-card p-4 p-md-5 h-100 shadow-sm">
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                        <div>
+                            <h2 class="h4 counsel-heading mb-1">Send an Inquiry</h2>
+                            <p class="text-muted small mb-0">Complete the form below and our legal desk will respond promptly.</p>
+                        </div>
+                        <a asp-area="Client" asp-controller="Home" asp-action="Contact" class="btn btn-sm btn-outline-secondary">
+                            <i class="bi bi-arrow-left me-1"></i>Back to Guide
+                        </a>
+                    </div>
+
+                    @if (TempData["SuccessMessage"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>@TempData["SuccessMessage"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    }
+
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger small" role="alert"></div>
+
+                    <form asp-area="Client" asp-controller="Home" asp-action="ContactForm" method="post" class="counsel-form" novalidate>
+                        @Html.AntiForgeryToken()
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label asp-for="Name" class="form-label"></label>
+                                <input asp-for="Name" class="form-control" placeholder="Enter your full name" autocomplete="name" />
+                                <span asp-validation-for="Name" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="Phone" class="form-label"></label>
+                                <input asp-for="Phone" class="form-control" placeholder="+91 77770-40804" autocomplete="tel" />
+                                <span asp-validation-for="Phone" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="Email" class="form-label"></label>
+                                <input asp-for="Email" class="form-control" placeholder="name@example.com" autocomplete="email" />
+                                <span asp-validation-for="Email" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="Subject" class="form-label"></label>
+                                <input asp-for="Subject" class="form-control" placeholder="e.g., Writ Petition, Bail, Civil Recovery, Legal Opinion" />
+                                <span asp-validation-for="Subject" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="Message" class="form-label"></label>
+                                <textarea asp-for="Message" class="form-control" rows="5" placeholder="Provide a concise summary of your matter, dates, and relief sought..."></textarea>
+                                <span asp-validation-for="Message" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12 pt-2 d-flex flex-wrap align-items-center justify-content-between gap-3">
+                                <button type="submit" class="btn btn-counsel-primary px-4 py-2">
+                                    <i class="bi bi-send me-2"></i>Submit Inquiry
+                                </button>
+                                <span class="text-muted small">Response within 1 business day</span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,121 @@
+﻿:root {
+    --insight-ink: #0f172a;
+    --insight-body: #334155;
+    --insight-muted: #64748b;
+    --insight-line: #e2e8f0;
+    --insight-surface: #f8fafc;
+    --insight-accent: #1e3a8a;
+}
+
+.sidebar-card {
+    border: 1px solid var(--insight-line) !important;
+    position: sticky;
+    top: 1.25rem;
+}
+
+.sidebar-scrollable {
+    max-height: 75vh;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+    .sidebar-scrollable::-webkit-scrollbar {
+        width: 5px;
+    }
+
+    .sidebar-scrollable::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 999px;
+    }
+
+.sidebar-toggle-btn {
+    border-color: var(--insight-line);
+    color: var(--insight-ink);
+    background-color: #ffffff;
+    border-radius: 0.65rem;
+    padding: 0.65rem 0.9rem;
+}
+
+    .sidebar-toggle-btn:not(.collapsed) .sidebar-chevron {
+        transform: rotate(180deg);
+    }
+
+.sidebar-chevron {
+    transition: transform 0.2s ease;
+}
+
+.sidebar-item {
+    color: var(--insight-body);
+    font-size: 0.92rem;
+    font-weight: 500;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+    .sidebar-item:hover {
+        background-color: var(--insight-surface);
+        color: var(--insight-ink);
+        transform: translateX(2px);
+    }
+
+.active-sidebar-item,
+.active-sidebar-item:hover,
+.active-sidebar-item:focus {
+    background-color: var(--insight-accent) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.banner-wrapper {
+    overflow: hidden;
+    max-height: 360px;
+    background-color: var(--insight-surface);
+    border: 1px solid var(--insight-line);
+}
+
+.banner-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+.page-title-text {
+    color: var(--insight-ink);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+.lead-description {
+    border-left: 3px solid var(--insight-accent);
+    padding-left: 0.95rem;
+}
+
+.crisp-text {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--insight-body);
+}
+
+    .crisp-text p {
+        margin-bottom: 1rem;
+    }
+
+.card.border-dark {
+    border-color: var(--insight-line) !important;
+    border-radius: 0.85rem !important;
+}
+
+@media (max-width: 767.98px) {
+    .sidebar-card {
+        position: static;
+    }
+
+    .sidebar-scrollable {
+        max-height: 55vh;
+    }
+
+    .banner-wrapper,
+    .banner-img {
+        height: 220px;
+    }
+}
