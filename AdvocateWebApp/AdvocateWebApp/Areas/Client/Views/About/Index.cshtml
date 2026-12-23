@@ -2,14 +2,11 @@
     ViewData["Title"] = "About Us";
 }
 
-@* Page Specific CSS link *@
-<link rel="stylesheet" href="~/css/about-us.css" asp-append-version="true" />
-
 <!-- 1. HERO BANNER -->
 <section class="about-hero">
     <div class="container-fluid container-lg">
         <h1>Advocate Ashish Kaushik</h1>
-        <p>Practicing at Punjab & Haryana High Court, Chandigarh | Justice, Integrity & Commitment</p>
+        <p>Practicing at Punjab &amp; Haryana High Court, Chandigarh | Justice, Integrity &amp; Commitment</p>
     </div>
 </section>
 
@@ -20,10 +17,12 @@
             <div class="story-content">
                 <h2>Who We Are</h2>
                 <p class="lead-description">Led by Advocate Ashish Kaushik, our practice is deeply rooted in delivering justice and expert legal counsel at the prestigious Punjab and Haryana High Court in Chandigarh.</p>
-                <p>With a profound understanding of complex legal frameworks, we specialize in high-stakes civil, criminal, and corporate litigation. Our approach combines aggressive courtroom advocacy with personalized, strategic planning to protect our clients' rights and secure favorable legal outcomes across the region.</p>
+                <p>With a profound understanding of complex legal frameworks, we specialize in high-stakes civil, criminal, and corporate litigation. Our approach combines strategic courtroom advocacy with personalized planning to protect our clients' rights and pursue favorable legal outcomes across the region.</p>
             </div>
             <div class="story-image">
-                <img src="~/images/about/Ashish.jpeg" alt="Law Firm Office" />
+                <img src="~/images/about/Ashish.jpeg"
+                     alt="Advocate Ashish Kaushik"
+                     asp-append-version="true" />
             </div>
         </div>
     </div>
@@ -35,11 +34,11 @@
         <div class="mv-grid">
             <div class="mv-card">
                 <h3>Our Mission</h3>
-                <p>To provide clear, strategic, and relentless legal representation at the High Court level, ensuring every client receives a fair trial, transparency, and the highest standard of legal ethics.</p>
+                <p>To provide clear, strategic, and dedicated legal representation at the High Court level, ensuring every client receives a fair trial, transparency, and the highest standard of legal ethics.</p>
             </div>
             <div class="mv-card">
                 <h3>Our Vision</h3>
-                <p>To be the most trusted and results-driven legal practice in Chandigarh, known for our integrity, deep legal acumen, and high success rate in landmark judgments.</p>
+                <p>To be a trusted and results-driven legal practice in Chandigarh, recognized for integrity, deep legal acumen, and strong representation in landmark judgments.</p>
             </div>
         </div>
     </div>
@@ -51,12 +50,12 @@
         <h2 class="section-title">Our Core Values</h2>
         <div class="values-grid">
             <div class="value-card">
-                <h4>Integrity & Ethics</h4>
-                <p>We strictly adhere to the Bar Council's professional standards, ensuring complete honesty in every High Court matter we represent.</p>
+                <h4>Integrity &amp; Ethics</h4>
+                <p>We strictly adhere to the Bar Council's professional standards, ensuring honesty and transparency in every High Court matter we represent.</p>
             </div>
             <div class="value-card">
                 <h4>Client Confidentiality</h4>
-                <p>Your privacy and sensitive case documents are 100% safeguarded under absolute attorney-client privilege.</p>
+                <p>Your privacy and sensitive case documents are safeguarded under strict attorney-client privilege.</p>
             </div>
             <div class="value-card">
                 <h4>Relentless Advocacy</h4>
@@ -109,43 +108,65 @@
         <h2 class="section-title">Meet The Counsel</h2>
         <div class="team-grid">
             <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&h=700&q=80"
-                     alt="Advocate Ashish Kaushik"
-                     style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top center; display: block;" />
+                <img src="~/images/about/Ashish.jpeg"
+                     alt="Adv. Ashish Kaushik"
+                     asp-append-version="true" />
                 <div class="team-info">
-                    <h3>Advocate Ashish Kaushik</h3>
-                    <p>Lead Counsel, Punjab & Haryana High Court</p>
+                    <h3>Adv. Ashish Kaushik</h3>
+                    <p>Managing Partner | Executive Member of Punjab &amp; Haryana High Court Bar Association</p>
                 </div>
             </div>
             <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=700&q=80"
-                     alt="Associate Lawyer"
-                     style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top center; display: block;" />
+                <img src="@Url.Content("~/images/about/Adv.Gurmanjot Singh.jpeg")"
+                     alt="Adv. Gurmanjot Singh"
+                     asp-append-version="true" />
                 <div class="team-info">
-                    <h3>Associate Counsel</h3>
-                    <p>Civil & Criminal Litigation</p>
+                    <h3>Adv. Gurmanjot Singh</h3>
+                    <p>Managing Partner | Civil &amp; Criminal Trial Court Expert, Handling All Matters of Punjab District Court</p>
                 </div>
             </div>
             <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&h=700&q=80"
-                     alt="Legal Advisor"
-                     style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top center; display: block;" />
+                <img src="@Url.Content("~/images/about/Adv.Arjun Sharma.jpeg")"
+                     alt="Adv. Arjun Sharma"
+                     asp-append-version="true" />
                 <div class="team-info">
-                    <h3>Legal Research Team</h3>
-                    <p>Case Strategy & Documentation</p>
+                    <h3>Adv. Arjun Sharma</h3>
+                    <p>Managing Partner | Civil &amp; Criminal Litigation, Handling All Matters of Haryana</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
+
 <!-- 7. AFFILIATIONS -->
 <section class="affiliations">
     <div class="container-fluid container-lg">
-        <h3 style="color: #FFFFFF; font-family: var(--font-heading);">Recognized & Affiliated With</h3>
+        <h3 class="affiliations-title">Recognized &amp; Affiliated With</h3>
+
+        <div class="affiliation-feature-card mx-auto mt-4">
+            <img src="~/images/about/phhc-executive-members.jpeg"
+                 alt="Executive Members of PHHC"
+                 asp-append-version="true"
+                 class="affiliation-photo" />
+            <div class="affiliation-caption">
+                <strong>Executive Members of PHHC</strong>
+                <span>Punjab &amp; Haryana High Court, Chandigarh</span>
+            </div>
+        </div>
+
         <div class="badges-flex">
-            <div class="badge-item">Punjab & Haryana High Court Bar Association</div>
-            <div class="badge-item">Bar Council of Punjab & Haryana</div>
-            <div class="badge-item">District Bar Association, Chandigarh</div>
+            <div class="badge-item">
+                <i class="bi bi-award-fill" aria-hidden="true"></i>
+                <span>Punjab &amp; Haryana High Court Bar Association</span>
+            </div>
+            <div class="badge-item">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                <span>Bar Council of Punjab &amp; Haryana</span>
+            </div>
+            <div class="badge-item">
+                <i class="bi bi-building" aria-hidden="true"></i>
+                <span>District Bar Association, Chandigarh</span>
+            </div>
         </div>
     </div>
 </section>
@@ -159,6 +180,6 @@
     </div>
 </section>
 
-@section Styles{
-    <link rel="stylesheet" href="~/css/about.css"/>
+@section Styles {
+    <link rel="stylesheet" href="~/css/about.css" asp-append-version="true" />
 }

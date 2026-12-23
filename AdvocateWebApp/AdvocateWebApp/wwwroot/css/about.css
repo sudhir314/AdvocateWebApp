@@ -53,7 +53,7 @@
         margin: 0 auto;
     }
 
-/* 2. Story Section */
+/* 2. Story Section (Kept as-is for balanced framing) */
 .about-story {
     padding: 75px 0;
     background-color: var(--bg-main);
@@ -61,8 +61,8 @@
 
 .story-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 44px;
     align-items: center;
 }
 
@@ -81,9 +81,15 @@
 
 .story-image img {
     width: 100%;
-    border-radius: 6px;
+    max-width: 340px;
+    aspect-ratio: 4 / 4.3;
+    object-fit: cover;
+    object-position: 50% 14%;
+    border-radius: 8px;
     border: 1px solid var(--border-light);
     box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    display: block;
+    margin: 0 auto;
 }
 
 /* 3. Mission & Vision */
@@ -215,86 +221,171 @@
 
 /* 6. Meet The Team */
 .team-section {
-    padding: 75px 0;
+    padding: 72px 0;
     background-color: var(--bg-main);
 }
 
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1020px;
+    margin: 0 auto;
+    align-items: stretch;
 }
 
 .team-card {
     background: var(--card-bg);
-    border-radius: 6px;
+    border-radius: 8px;
     overflow: hidden;
     border: 1px solid var(--border-light);
     text-align: center;
-    transition: transform 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
     .team-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+        transform: translateY(-3px);
+        border-color: rgba(197, 168, 128, 0.7);
+        box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
     }
+
     .team-card img {
         width: 100%;
-        height: 320px; /* Portrait ke liye thodi zyada height */
+        aspect-ratio: 4 / 5;
         object-fit: cover;
-        object-position: top center; /* Face/Head ko upar se crop hone se bachayega */
+        object-position: top center;
         display: block;
+        flex-shrink: 0;
+        background-color: #1e293b;
     }
 
 .team-info {
-    padding: 20px;
+    padding: 16px 16px 18px;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-top: 2px solid rgba(197, 168, 128, 0.35);
 }
 
     .team-info h3 {
         font-family: var(--font-heading);
-        font-size: 1.25rem;
+        font-size: 1.12rem;
         color: var(--heading-dark);
+        margin-bottom: 5px;
+        line-height: 1.3;
     }
 
     .team-info p {
         color: var(--accent-gold);
         font-weight: var(--fw-semibold);
-        font-size: 0.9rem;
-        margin-top: 4px;
+        font-size: 0.84rem;
+        line-height: 1.45;
+        margin: 0;
     }
 
 /* 7. Affiliations & Badges */
 .affiliations {
-    padding: 45px 0;
+    padding: 60px 0;
     text-align: center;
     background: var(--header-footer-bg);
-    border-top: 1px solid rgba(197, 168, 128, 0.15);
+    border-top: 1px solid rgba(197, 168, 128, 0.2);
 }
 
+    .affiliations-title,
     .affiliations h3 {
         font-family: var(--font-heading);
         color: #FFFFFF;
         letter-spacing: var(--ls-heading);
+        font-size: 1.65rem;
+        margin-bottom: 0;
+    }
+
+.affiliation-feature-card {
+    max-width: 860px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(197, 168, 128, 0.45);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+}
+
+.affiliation-photo {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 460px;
+    object-fit: cover;
+    object-position: 50% 16%;
+    display: block;
+}
+
+.affiliation-caption {
+    padding: 14px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    background: rgba(11, 25, 44, 0.85);
+    border-top: 1px solid rgba(197, 168, 128, 0.25);
+}
+
+    .affiliation-caption strong {
+        color: #FFFFFF;
+        font-family: var(--font-heading);
+        font-size: 1.05rem;
+        letter-spacing: 0.02em;
+    }
+
+    .affiliation-caption span {
+        color: var(--accent-gold);
+        font-size: 0.9rem;
+        font-weight: var(--fw-semibold);
     }
 
 .badges-flex {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    align-items: stretch;
+    gap: 16px;
     flex-wrap: wrap;
-    margin-top: 22px;
+    margin-top: 26px;
 }
 
-.badge {
+.badge,
+.badge-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     border: 1px solid var(--accent-gold);
-    padding: 10px 24px;
-    border-radius: 4px;
-    color: var(--accent-gold);
+    padding: 12px 22px;
+    border-radius: 999px;
+    color: #F8FAFC;
     font-family: var(--font-body);
     font-weight: var(--fw-semibold);
-    font-size: 0.9rem;
-    background: transparent;
+    font-size: 0.92rem;
+    background: rgba(255, 255, 255, 0.06);
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
+
+    .badge i,
+    .badge-item i {
+        color: var(--accent-gold);
+        font-size: 1.05rem;
+        flex-shrink: 0;
+    }
+
+    .badge:hover,
+    .badge-item:hover {
+        background: rgba(197, 168, 128, 0.18);
+        border-color: #FFFFFF;
+        color: #FFFFFF;
+        transform: translateY(-2px);
+    }
 
 /* 8. Call to Action (CTA) Banner */
 .cta-banner {
@@ -343,6 +434,15 @@
         gap: 30px;
     }
 
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 720px;
+    }
+
+    .affiliation-photo {
+        max-height: 360px;
+    }
+
     .timeline {
         flex-direction: column;
         align-items: flex-start;
@@ -366,5 +466,29 @@
 
     .dot {
         margin: 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+    }
+
+    .affiliation-photo {
+        aspect-ratio: 4 / 3;
+        max-height: 260px;
+    }
+
+    .affiliation-caption {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .badge,
+    .badge-item {
+        width: 100%;
+        justify-content: flex-start;
+        border-radius: 8px;
     }
 }

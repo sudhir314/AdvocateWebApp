@@ -1,0 +1,10 @@
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\article-pub.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\cheque-bounce.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\consumer-court.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\divorce-guide.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\how-to-get-bail.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\internship.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\research-paper.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\sc-updates.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\service-law.png
+E:\All_projects_live\locked\AdvocateWebApp\AdvocateWebApp\AdvocateWebApp\wwwroot\images\insights\writ-guide.png

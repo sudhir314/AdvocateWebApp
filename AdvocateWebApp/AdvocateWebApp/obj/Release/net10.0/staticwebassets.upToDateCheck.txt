@@ -74,17 +74,20 @@ wwwroot\css\about.css
 wwwroot\css\home.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\images\about\Adv.Arjun Sharma.jpeg
+wwwroot\images\about\Adv.Gurmanjot Singh.jpeg
 wwwroot\images\about\Ashish.jpeg
-wwwroot\images\insights\banners\article-pub.png
-wwwroot\images\insights\banners\cheque-bounce.png
-wwwroot\images\insights\banners\consumer-court.png
-wwwroot\images\insights\banners\divorce-guide.png
-wwwroot\images\insights\banners\how-to-get-bail.png
-wwwroot\images\insights\banners\internship.png
-wwwroot\images\insights\banners\research-paper.png
-wwwroot\images\insights\banners\sc-updates.png
-wwwroot\images\insights\banners\service-law.png
-wwwroot\images\insights\banners\writ-guide.png
+wwwroot\images\about\phhc-executive-members.jpeg
+wwwroot\images\insights\article-pub.jpg
+wwwroot\images\insights\cheque-bounce.jpg
+wwwroot\images\insights\consumer-court.jpg
+wwwroot\images\insights\divorce-guide.jpg
+wwwroot\images\insights\how-to-get-bail.jpg
+wwwroot\images\insights\internship.jpg
+wwwroot\images\insights\research-paper.jpg
+wwwroot\images\insights\sc-updates.jpg
+wwwroot\images\insights\service-law.jpg
+wwwroot\images\insights\writ-guide.jpg
 wwwroot\images\practiceArea\banners\ACP-MACP.png
 wwwroot\images\practiceArea\banners\Anticipatory-Bail.png
 wwwroot\images\practiceArea\banners\Appeal.png

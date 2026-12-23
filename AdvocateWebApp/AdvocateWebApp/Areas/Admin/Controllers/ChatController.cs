@@ -1,7 +1,4 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Hosting;
-using System.IO;
-using System.Linq;
 
 namespace AdvocateWebApp.Areas.Admin.Controllers
 {

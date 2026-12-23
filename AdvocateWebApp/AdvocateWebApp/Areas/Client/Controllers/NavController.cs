@@ -1,7 +1,8 @@
-﻿
-using AdvocateWebApp.DataAccess.Data;
+﻿using AdvocateWebApp.DataAccess.Data;
+using AdvocateWebApp.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace AdvocateWebApp.Areas.Client.Controllers
 {
@@ -10,42 +11,62 @@ namespace AdvocateWebApp.Areas.Client.Controllers
     public class NavController : Controller
     {
         private readonly ApplicationDbContext _context;
+        private readonly IMemoryCache _cache;
 
-        public NavController(ApplicationDbContext context)
+        private const string AllActiveServicesCacheKey = "practice_areas_all_active";
+
+        public NavController(ApplicationDbContext context, IMemoryCache cache)
         {
             _context = context;
+            _cache = cache;
         }
 
-        // Support both: /Client/Nav/PracticeArea?slug=writ-petitions AND /Client/Nav/PracticeArea/writ-petitions
         [HttpGet]
         [Route("/Client/Nav/PracticeArea/{slug?}")]
         public async Task<IActionResult> PracticeArea(string slug)
         {
             if (string.IsNullOrWhiteSpace(slug))
             {
-                // Default fallback slug agar URL me slug na bheja gaya ho
                 slug = "anticipatory-bail";
             }
 
-            // AsNoTracking() se read performance improve hoti hai
-            var service = await _context.PracticeAreaServices
-                .AsNoTracking()
-                .FirstOrDefaultAsync(s => s.Slug == slug && s.IsActive);
+            var sidebarServices = await _cache.GetOrCreateAsync(AllActiveServicesCacheKey, async entry =>
+            {
+                entry.AbsoluteExpirationRelativeToNow = TimeSpan.FromMinutes(30);
+
+                return await _context.PracticeAreaServices
+                    .AsNoTracking()
+                    .Where(s => s.IsActive)
+                    .OrderBy(s => s.CategoryName)
+                    .ThenBy(s => s.DisplayOrder)
+                    .Select(s => new PracticeAreaService
+                    {
+                        Id = s.Id,
+                        Slug = s.Slug,
+                        Title = s.Title,
+                        CategoryName = s.CategoryName,
+                        DisplayOrder = s.DisplayOrder
+                    })
+                    .ToListAsync();
+            });
+
+            string serviceCacheKey = $"practice_area_slug_{slug.ToLowerInvariant()}";
+            var service = await _cache.GetOrCreateAsync(serviceCacheKey, async entry =>
+            {
+                entry.AbsoluteExpirationRelativeToNow = TimeSpan.FromMinutes(30);
+
+                return await _context.PracticeAreaServices
+                    .AsNoTracking()
+                    .FirstOrDefaultAsync(s => s.Slug == slug && s.IsActive);
+            });
 
             if (service == null)
             {
-                // Note: Agar database me slug ka data insert nahi hua hai tab hi 404 aayega
+                _cache.Remove(serviceCacheKey);
                 return NotFound();
             }
 
-            // Sidebar navigation ke liye saare active services fetch kar rahe hain
-            ViewBag.AllServices = await _context.PracticeAreaServices
-                .AsNoTracking()
-                .Where(s => s.IsActive)
-                .OrderBy(s => s.CategoryName)
-                .ThenBy(s => s.DisplayOrder)
-                .ToListAsync();
-
+            ViewBag.AllServices = sidebarServices;
             return View(service);
         }
     }
